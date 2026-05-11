@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Models/Models.csproj" />
+  <Project Path="Practice19-20/Practice19-20.csproj" />
+</Solution>
